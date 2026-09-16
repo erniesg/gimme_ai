@@ -14,3 +14,13 @@ __pycache__/
 node_modules/
 
 .DS_Store
+
+# Coverage files
+.coverage
+.coverage.*
+htmlcov/
+*.cover
+*.py,cover
+
+# Workflow test results
+workflow_validation_results.json
